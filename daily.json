@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+     "url": "https://huggingface.co/papers/2612.17181",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content."
+    },
+    {
+     "kind": "paper",
+     "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+     "url": "https://huggingface.co/papers/2612.14777",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does …"
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+     "url": "https://huggingface.co/papers/2612.17246",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "pretrain",
+     "note": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information."
+    },
+    {
+     "kind": "paper",
+     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+     "url": "https://huggingface.co/papers/2612.15631",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "speech",
+     "note": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models t…"
+    },
+    {
+     "kind": "paper",
+     "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+     "url": "https://huggingface.co/papers/2612.17172",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it co…"
+    },
+    {
+     "kind": "paper",
+     "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+     "url": "https://huggingface.co/papers/2612.15910",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability."
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+     "url": "https://huggingface.co/papers/2612.15464",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "serve",
+     "note": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion."
+    },
+    {
+     "kind": "paper",
+     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+     "url": "https://huggingface.co/papers/2612.16918",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "multimodal",
+     "note": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success."
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
