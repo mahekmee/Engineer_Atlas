@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+     "url": "https://huggingface.co/papers/2612.16318",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "safety",
+     "note": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target heal…"
+    },
+    {
+     "kind": "paper",
+     "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+     "url": "https://huggingface.co/papers/2612.17072",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "rlbasics",
+     "note": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining."
+    },
+    {
+     "kind": "paper",
+     "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+     "url": "https://huggingface.co/papers/2612.18627",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. …"
+    },
+    {
+     "kind": "paper",
+     "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+     "url": "https://huggingface.co/papers/2612.17541",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To …"
+    },
+    {
+     "kind": "paper",
+     "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+     "url": "https://huggingface.co/papers/2612.18985",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "rlbasics",
+     "note": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting pretraining and task fine-tuning."
+    },
+    {
+     "kind": "paper",
+     "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+     "url": "https://huggingface.co/papers/2612.10413",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "effattn",
+     "note": "SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving reconstruction consistency and articulation estimation for robotic manipulation and …"
+    },
+    {
+     "kind": "paper",
+     "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+     "url": "https://huggingface.co/papers/2612.15490",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "serve",
+     "note": "StreamJIT decouples answer preparation from notification delivery using a duplex architecture and temporal notification module to enable low-latency proactive streaming video monitoring, improving request fulfillment rate over a Qwen3-VL-4B-Instruct baseline."
+    },
+    {
+     "kind": "paper",
+     "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+     "url": "https://huggingface.co/papers/2612.18226",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "CoWISE jointly trains a shared-backbone world model and agent so task outcomes shape the world model’s predictions, improving agent decisions and robustness with small 7B/9B models."
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
