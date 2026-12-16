@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "360°-JEPA: Latent Prediction Is All You Need",
+     "url": "https://huggingface.co/papers/2612.22573",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "serve",
+     "note": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost."
+    },
+    {
+     "kind": "paper",
+     "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+     "url": "https://huggingface.co/papers/2612.22951",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations."
+    },
+    {
+     "kind": "paper",
+     "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+     "url": "https://huggingface.co/papers/2612.11004",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems."
+    },
+    {
+     "kind": "paper",
+     "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+     "url": "https://huggingface.co/papers/2612.21257",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "multimodal",
+     "note": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipelin…"
+    },
+    {
+     "kind": "paper",
+     "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+     "url": "https://huggingface.co/papers/2612.24800",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-…"
+    },
+    {
+     "kind": "paper",
+     "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+     "url": "https://huggingface.co/papers/2612.13532",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": null,
+     "note": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization."
+    },
+    {
+     "kind": "paper",
+     "title": "Finding scientific opportunities for artificial intelligence",
+     "url": "https://huggingface.co/papers/2612.23625",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "posttrain",
+     "note": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scien…"
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+     "url": "https://huggingface.co/papers/2612.24999",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": null,
+     "note": "Dexterous manipulation systems can be organized into task decision-making, motion generation, and contact execution layers, with contact execution and contact data emerging as the key bottleneck for future progress."
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
