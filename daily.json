@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+     "url": "https://huggingface.co/papers/2612.11568",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "safety",
+     "note": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion."
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+     "url": "https://huggingface.co/papers/2612.25958",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "diffusion",
+     "note": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or moda…"
+    },
+    {
+     "kind": "paper",
+     "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+     "url": "https://huggingface.co/papers/2612.21769",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "serve",
+     "note": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation."
+    },
+    {
+     "kind": "paper",
+     "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+     "url": "https://huggingface.co/papers/2612.21936",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "safety",
+     "note": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physic…"
+    },
+    {
+     "kind": "paper",
+     "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+     "url": "https://huggingface.co/papers/2612.23913",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "pretrain",
+     "note": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance."
+    },
+    {
+     "kind": "paper",
+     "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+     "url": "https://huggingface.co/papers/2612.26190",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed."
+    },
+    {
+     "kind": "paper",
+     "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+     "url": "https://huggingface.co/papers/2611.09218",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs exp…"
+    },
+    {
+     "kind": "paper",
+     "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+     "url": "https://huggingface.co/papers/2612.26079",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck."
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
