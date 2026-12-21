@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+     "url": "https://huggingface.co/papers/2612.10994",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1."
+    },
+    {
+     "kind": "paper",
+     "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+     "url": "https://huggingface.co/papers/2612.28863",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts.…"
+    },
+    {
+     "kind": "paper",
+     "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+     "url": "https://huggingface.co/papers/2612.29491",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Web2LongTraj mines natural web corpora into source-grounded long-horizon agent trajectories and expands them with AnchorStretch and ArtifactStitch, enabling mid-training of Olmo-3 models that improves tool calling, multi-step interaction, long-horizon memory, …"
+    },
+    {
+     "kind": "paper",
+     "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+     "url": "https://huggingface.co/papers/2612.31363",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense."
+    },
+    {
+     "kind": "paper",
+     "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+     "url": "https://huggingface.co/papers/2612.30448",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "multimodal",
+     "note": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial struc…"
+    },
+    {
+     "kind": "paper",
+     "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+     "url": "https://huggingface.co/papers/2612.11317",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "LQ-Molecule is a non-Markovian generative model with multiscale memory and a dual-track spatiotemporal diffusion architecture that generates long all-atom biomolecular trajectories and supports diverse dynamics tasks with high accuracy and speed."
+    },
+    {
+     "kind": "paper",
+     "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+     "url": "https://huggingface.co/papers/2612.20556",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without …"
+    },
+    {
+     "kind": "paper",
+     "title": "Demystifying Thinking With Images",
+     "url": "https://huggingface.co/papers/2612.12272",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "reason",
+     "note": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback."
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
