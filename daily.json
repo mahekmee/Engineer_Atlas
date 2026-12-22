@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+     "url": "https://huggingface.co/papers/2612.18102",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness."
+    },
+    {
+     "kind": "paper",
+     "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+     "url": "https://huggingface.co/papers/2612.29342",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incur…"
+    },
+    {
+     "kind": "paper",
+     "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+     "url": "https://huggingface.co/papers/2612.34071",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "rlbasics",
+     "note": "A real-to-sim-to-real framework uses a vision-language agent and an autoregressive video diffusion renderer to generate photorealistic simulated experience, improving real-robot policy execution by reducing action segments and active execution time."
+    },
+    {
+     "kind": "paper",
+     "title": "Ichnia: From General to Medical Deep Research",
+     "url": "https://huggingface.co/papers/2612.34550",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision."
+    },
+    {
+     "kind": "paper",
+     "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+     "url": "https://huggingface.co/papers/2612.32326",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable…"
+    },
+    {
+     "kind": "paper",
+     "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+     "url": "https://huggingface.co/papers/2612.32252",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both t…"
+    },
+    {
+     "kind": "paper",
+     "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+     "url": "https://huggingface.co/papers/2612.19105",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "OEABench is a fine-grained evidence attribution benchmark that evaluates omni models’ joint use of multimodal evidence and their susceptibility to cross-modal distractions through controlled audiovisual questions and interventions."
+    },
+    {
+     "kind": "paper",
+     "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+     "url": "https://huggingface.co/papers/2612.25624",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understa…"
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
