@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+     "url": "https://huggingface.co/papers/2612.35593",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal model…"
+    },
+    {
+     "kind": "paper",
+     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+     "url": "https://huggingface.co/papers/2612.36899",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance."
+    },
+    {
+     "kind": "paper",
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "url": "https://huggingface.co/papers/2612.35514",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) …"
+    },
+    {
+     "kind": "paper",
+     "title": "Looping Can Improve LLM Self-Assessment",
+     "url": "https://huggingface.co/papers/2612.36998",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "pretrain",
+     "note": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains."
+    },
+    {
+     "kind": "paper",
+     "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+     "url": "https://huggingface.co/papers/2612.30173",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and al…"
+    },
+    {
+     "kind": "paper",
+     "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+     "url": "https://huggingface.co/papers/2612.37602",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and e…"
+    },
+    {
+     "kind": "paper",
+     "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+     "url": "https://huggingface.co/papers/2612.37744",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort…"
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Complementary Item Information for Generative Recommendation",
+     "url": "https://huggingface.co/papers/2612.35385",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": null,
+     "note": "CVGR² combines multiple semantic ID views, dense representations, and a Learn-Before-Fuse training strategy with history-aware re-ranking to improve generative recommendation."
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
