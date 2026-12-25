@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+     "url": "https://huggingface.co/papers/2612.32186",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "effattn",
+     "note": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition lo…"
+    },
+    {
+     "kind": "paper",
+     "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+     "url": "https://huggingface.co/papers/2612.39353",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loo…"
+    },
+    {
+     "kind": "paper",
+     "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+     "url": "https://huggingface.co/papers/2612.39578",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas…"
+    },
+    {
+     "kind": "paper",
+     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+     "url": "https://huggingface.co/papers/2612.31967",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks."
+    },
+    {
+     "kind": "paper",
+     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+     "url": "https://huggingface.co/papers/2612.41368",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale …"
+    },
+    {
+     "kind": "paper",
+     "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+     "url": "https://huggingface.co/papers/2612.41443",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality."
+    },
+    {
+     "kind": "paper",
+     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+     "url": "https://huggingface.co/papers/2612.38897",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results."
+    },
+    {
+     "kind": "paper",
+     "title": "MoRA-World: A World Robots Can Practice In",
+     "url": "https://huggingface.co/papers/2612.40964",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "rlbasics",
+     "note": "A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrations."
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
