@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+     "url": "https://huggingface.co/papers/2612.41291",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can p…"
+    },
+    {
+     "kind": "paper",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer."
+    },
+    {
+     "kind": "paper",
+     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+     "url": "https://huggingface.co/papers/2612.31967",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks."
+    },
+    {
+     "kind": "paper",
+     "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+     "url": "https://huggingface.co/papers/2612.32186",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "effattn",
+     "note": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition lo…"
+    },
+    {
+     "kind": "paper",
+     "title": "Omni-Agent: Harnessing Agents for Any Modality",
+     "url": "https://huggingface.co/papers/2612.35524",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atla…"
+    },
+    {
+     "kind": "paper",
+     "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+     "url": "https://huggingface.co/papers/2612.39353",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loo…"
+    },
+    {
+     "kind": "paper",
+     "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+     "url": "https://huggingface.co/papers/2612.39578",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "rag",
+     "note": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas…"
+    },
+    {
+     "kind": "paper",
+     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+     "url": "https://huggingface.co/papers/2612.38897",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results."
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
