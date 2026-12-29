@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+     "url": "https://huggingface.co/papers/2612.42213",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "safety",
+     "note": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panor…"
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+     "url": "https://huggingface.co/papers/2612.41976",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "SpeedCUA pairs a fast 4B executor with a 27B supervisor and trains them via collaborative self-play reinforcement learning to complete computer-use tasks more quickly while preserving high success."
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+     "url": "https://huggingface.co/papers/2612.27445",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "reason",
+     "note": "ContrastFlow, a training-free test-time method, improves robot action generation by masking attended visual tokens and amplifying contrast in velocity predictions during flow integration, enhancing multiple vision-language-action and world action models on out…"
+    },
+    {
+     "kind": "paper",
+     "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+     "url": "https://huggingface.co/papers/2612.41890",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sand…"
+    },
+    {
+     "kind": "paper",
+     "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+     "url": "https://huggingface.co/papers/2612.42483",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coo…"
+    },
+    {
+     "kind": "paper",
+     "title": "Code2World2Action: Code-Guided World Action Models",
+     "url": "https://huggingface.co/papers/2612.42338",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A coding agent builds a physics-based simulated twin of a scene, verifies a programmatic plan, and renders a twin video that a world action model follows in closed loop, enabling robot manipulation of unseen tasks and layouts without new human videos."
+    },
+    {
+     "kind": "paper",
+     "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+     "url": "https://huggingface.co/papers/2612.44721",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time i…"
+    },
+    {
+     "kind": "paper",
+     "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+     "url": "https://huggingface.co/papers/2612.44397",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "reason",
+     "note": "ReDAPT converts fully post-trained non-recurrent Transformers into looped models through supervised fine-tuning and on-policy distillation, improving math, code, and tool-use performance across several model families."
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
