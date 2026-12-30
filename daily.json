@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When Agents Can Rewrite Model Weights",
+     "url": "https://huggingface.co/papers/2612.44245",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had mo…"
+    },
+    {
+     "kind": "paper",
+     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+     "url": "https://huggingface.co/papers/2612.45409",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "diffusion",
+     "note": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions."
+    },
+    {
+     "kind": "paper",
+     "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+     "url": "https://huggingface.co/papers/2612.43788",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation …"
+    },
+    {
+     "kind": "paper",
+     "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+     "url": "https://huggingface.co/papers/2612.45443",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "diffusion",
+     "note": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from multi-view diffusion representations under mix…"
+    },
+    {
+     "kind": "paper",
+     "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+     "url": "https://huggingface.co/papers/2612.45348",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "evals",
+     "note": "CodeWorld-Bench evaluates code-to-video generation by pairing intended shot recordings with editable reference programs, measuring task satisfaction and guide fidelity across coding agents and video generators."
+    },
+    {
+     "kind": "paper",
+     "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+     "url": "https://huggingface.co/papers/2612.43752",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "rlbasics",
+     "note": "A screening method for generated robot videos filters out action-incompatible examples, improving manipulation success across visual shifts and embodiments."
+    },
+    {
+     "kind": "paper",
+     "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+     "url": "https://huggingface.co/papers/2612.47147",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "diffusion",
+     "note": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and…"
+    },
+    {
+     "kind": "paper",
+     "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+     "url": "https://huggingface.co/papers/2612.37570",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Throu…"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
