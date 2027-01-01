@@ -1,6 +1,66 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+     "url": "https://huggingface.co/papers/2612.51192",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "reason",
+     "note": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations."
+    },
+    {
+     "kind": "paper",
+     "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+     "url": "https://huggingface.co/papers/2612.47935",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action poli…"
+    },
+    {
+     "kind": "paper",
+     "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+     "url": "https://huggingface.co/papers/2612.44359",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction."
+    },
+    {
+     "kind": "paper",
+     "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+     "url": "https://huggingface.co/papers/2612.49296",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "diffusion",
+     "note": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster infere…"
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+     "url": "https://huggingface.co/papers/2612.48314",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": null,
+     "note": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time."
+    },
+    {
+     "kind": "paper",
+     "title": "In Search of Lost Consistency in Dataset Distillation",
+     "url": "https://huggingface.co/papers/2612.43762",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "peft",
+     "note": "Dataset distillation can reduce training costs but only partially replaces full datasets, while distilled data rank hyperparameters more reliably than architectures, motivating a testbed and evaluation protocol that report consistency alongside accuracy."
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
@@ -2718,66 +2778,6 @@
      "level": "Advanced",
      "topic": "diffusion",
      "note": "Keeps streaming video generation stable well past the length it was trained on."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-16",
-   "summary": "Agents everywhere: robotics roadmaps, memory systems for agents, and faster decoding for vision-language models.",
-   "items": [
-    {
-     "kind": "paper",
-     "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-     "url": "https://huggingface.co/papers/2611.18359",
-     "source": "Hugging Face Papers",
-     "level": "Intermediate",
-     "topic": "agents",
-     "note": "A survey and roadmap for robots driven by a foundation model plus an agent harness. Easy to read as an overview of the field."
-    },
-    {
-     "kind": "paper",
-     "title": "MIRIX-2.0: Multi-Agent Memory System",
-     "url": "https://huggingface.co/papers/2611.12068",
-     "source": "Hugging Face Papers",
-     "level": "Intermediate",
-     "topic": "rag",
-     "note": "Long-term memory for LLM agents without fine-tuning. A close relative of retrieval-augmented generation."
-    },
-    {
-     "kind": "paper",
-     "title": "MMFlash: Faster Speculative Decoding for Vision-Language Models",
-     "url": "https://huggingface.co/papers/2611.18482",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "effattn",
-     "note": "Up to 3.58× faster generation with no loss in output quality, using speculative decoding and sparse attention for long video."
-    },
-    {
-     "kind": "paper",
-     "title": "Loopback Transformer: A Unified View of Residual Looped Transformers",
-     "url": "https://huggingface.co/papers/2611.07226",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "tf",
-     "note": "Reuses the same layers in a loop, with finer control over the updates. Beats standard and looped baselines."
-    },
-    {
-     "kind": "paper",
-     "title": "JVT: Just Video Transformer for pixel-space video diffusion",
-     "url": "https://huggingface.co/papers/2611.18549",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "diffusion",
-     "note": "Video diffusion straight on pixels, with no autoencoder. A clean, minimal design worth reading after DDPM."
-    },
-    {
-     "kind": "paper",
-     "title": "Mobile AI Factory: Specialized Language Models for Your Phone",
-     "url": "https://huggingface.co/papers/2611.13509",
-     "source": "Hugging Face Papers",
-     "level": "Intermediate",
-     "topic": "peft",
-     "note": "An agent that automatically fine-tunes and quantizes small models to fit a specific phone."
     }
    ]
   }
