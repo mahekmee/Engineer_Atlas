@@ -1,6 +1,84 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MetaEnv: Learning to Build an Agent-Native World",
+     "url": "https://huggingface.co/papers/2612.39189",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic Wor…"
+    },
+    {
+     "kind": "paper",
+     "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+     "url": "https://huggingface.co/papers/2612.51192",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "reason",
+     "note": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations."
+    },
+    {
+     "kind": "paper",
+     "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+     "url": "https://huggingface.co/papers/2612.48539",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy."
+    },
+    {
+     "kind": "paper",
+     "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+     "url": "https://huggingface.co/papers/2612.49973",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "reason",
+     "note": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tas…"
+    },
+    {
+     "kind": "paper",
+     "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+     "url": "https://huggingface.co/papers/2612.44359",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction."
+    },
+    {
+     "kind": "paper",
+     "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+     "url": "https://huggingface.co/papers/2612.47935",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": "agents",
+     "note": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action poli…"
+    },
+    {
+     "kind": "paper",
+     "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+     "url": "https://huggingface.co/papers/2612.49296",
+     "source": "Hugging Face Papers",
+     "level": "Advanced",
+     "topic": "diffusion",
+     "note": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster infere…"
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+     "url": "https://huggingface.co/papers/2612.48314",
+     "source": "Hugging Face Papers",
+     "level": "Intermediate",
+     "topic": null,
+     "note": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time."
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "summary": "Most-upvoted papers on Hugging Face Daily Papers.",
    "items": [
@@ -2709,75 +2787,6 @@
      "level": "Intermediate",
      "topic": "rag",
      "note": "Continual recursive self-improvement lets harness optimizers reuse and revise prior edits across changing benchmarks or policy models by storing rationales, predicted and observed outcomes, and evaluation contexts in a self-improvement memory, improving final …"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "summary": "Top-voted papers on Hugging Face Daily Papers today: a fully open model family, harder benchmarks for coding agents, and a new defense against prompt injection.",
-   "items": [
-    {
-     "kind": "paper",
-     "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
-     "url": "https://huggingface.co/papers/2611.21003",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "moe",
-     "note": "Six fully open models, from a 0.9B dense model to a 375B mixture-of-experts. Good for seeing how a whole model family is designed and trained."
-    },
-    {
-     "kind": "paper",
-     "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees",
-     "url": "https://huggingface.co/papers/2611.20218",
-     "source": "Hugging Face Papers",
-     "level": "Intermediate",
-     "topic": "agents",
-     "note": "Realistic software assignments, from clarifying the task to handing it off. Current coding agents complete few of them."
-    },
-    {
-     "kind": "paper",
-     "title": "SPILLWAY: Defending Tool-Using Agents against Prompt Injection",
-     "url": "https://huggingface.co/papers/2611.07222",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "safety",
-     "note": "Separates deciding what an agent may act on from cleaning its inputs, to stop hidden instructions in web pages and documents."
-    },
-    {
-     "kind": "paper",
-     "title": "PaperCritic: Training AI Reviewers to Assess the Soundness of Papers",
-     "url": "https://huggingface.co/papers/2611.17834",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "posttrain",
-     "note": "An AI reviewer trained with reinforcement learning to find soundness problems in research papers."
-    },
-    {
-     "kind": "paper",
-     "title": "Latent Feedback Is a Compute and Data Amplifier",
-     "url": "https://huggingface.co/papers/2611.20404",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "tf",
-     "note": "Feeds each token's top-layer state into the next token's input. A small change to the standard Transformer that makes training more efficient."
-    },
-    {
-     "kind": "paper",
-     "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552B Parameters",
-     "url": "https://huggingface.co/papers/2611.21607",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "scaling",
-     "note": "Tests whether scaling laws also hold for models that control robots."
-    },
-    {
-     "kind": "paper",
-     "title": "MovieRoll: Rolling Out Long-Form Videos",
-     "url": "https://huggingface.co/papers/2611.21339",
-     "source": "Hugging Face Papers",
-     "level": "Advanced",
-     "topic": "diffusion",
-     "note": "Keeps streaming video generation stable well past the length it was trained on."
     }
    ]
   }
